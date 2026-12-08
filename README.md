@@ -24,7 +24,7 @@ A repeatable 30-second faceless Short system: one hook, one caption system, one 
 
 - **Hook strength:** the hook is a template with hard constraints — max 10 words, a number, a contradiction, result stated and how withheld by 2.0s. No "Hey guys", no intro, no logo.
 - **Caption system:** a complete spec, not a vibe — font, size range, stroke width, exact pixel placement, the one-yellow-word rule and why (70–80% watch muted).
-- **Retention design:** a second-by-second beat map with three dated re-hooks, cut rules (2.5s max shot), and a diagnostic — if average view duration is under 15s, move the twist to 0:15.
+- **Retention design:** a second-by-second beat map with three dated re-hooks, cut rules (2.5s max shot), and a diagnostic — if average view duration is under 15s, move the twist to 0:15; if the 0:22 re-hook loses over 30% of remaining viewers, make the failure bigger, not the win.
 - **Repeatability:** the same beat map, caption preset and loop-back ending carry series to series; one change per episode, never three. The worked example proves the formula runs end to end on a real topic.
 
 ## Run

@@ -76,7 +76,9 @@ Cut rules: no shot longer than 2.5s; cut on every sentence boundary;
 B-roll changes every 1.5-2.0s; zoom in 105-110% on every re-hook.
 Retention math to check before posting: if the average view duration
 is under 15s, the twist came too late - move it to 0:15. If viewers
-leave at 0:02, the hook had no number - add one.
+leave at 0:02, the hook had no number - add one. If the 0:22 re-hook
+loses more than 30% of the remaining viewers, the twist was not
+surprising enough - make the failure bigger, not the win.
 
 ============================================================
 D. TOOLCHAIN + EXACT SETTINGS
@@ -153,7 +155,8 @@ REQUIRED_DETAILS = [
     "06:00", "02:00", "03:30", "05:00", "$14.20", "$0.80",
     "Anton", "96-110", "#FFD60A", "1080 x 1920", "30 fps",
     "12 Mbps", "-14 LUFS", "ElevenLabs", "CapCut",
-    "0:08", "0:15", "0:22", "2.5s", "0.08s",
+    "0:08", "0:15", "0:22", "2.5s", "0.08s", "70-80%",
+    "120-150 words", "45%", "75%", "1.05x",
 ]
 
 
